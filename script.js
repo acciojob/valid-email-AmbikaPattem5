@@ -1,5 +1,13 @@
 function validEmail(str) {
   //your JS code here.
+	const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+	const regex1 = /^[^\s@]+@[^\s@]+\.[^\s@]+\.[^\s@]$/
+	if(regex.test(str) || regex1.test(str)){
+		return true;
+	}
+	else{
+		return false
+	}
 }
 
 // Do not change the code below.
